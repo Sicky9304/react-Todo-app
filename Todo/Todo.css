@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+html{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: burlywood;
+}
+.main-div{
+    margin: 20px auto;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    background-color: blueviolet;
+    min-width: 600px;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+header{
+    text-align: center;
+}
+
+.form{
+    display: flex;
+    justify-content: space-around;
+    min-width: 400px;
+    margin: 30px auto 0 auto;
+    padding: 30px 0;
+    background-color: blue;
+    border-radius: 10px 10px 0 0;
+    -webkit-border-radius: 10px 10px 0 0;
+    -moz-border-radius: 10px 10px 0 0;
+    -ms-border-radius: 10px 10px 0 0;
+    -o-border-radius: 10px 10px 0 0;
+}
+
+.todo-input{
+    /*margin-right:10px;
+    */padding: 10px;
+    border: none;
+    font-weight: 600;
+    border-radius: 20px 0 0 20px;
+    -webkit-border-radius: 20px 0 0 20px;
+    -moz-border-radius: 20px 0 0 20px;
+    -ms-border-radius: 20px 0 0 20px;
+    -o-border-radius: 20px 0 0 20px;
+}
+
+.add-task{
+    /* margin-left: 10px; */
+    padding: 10px;
+    background-color: aqua;
+    border-radius: 0 20px 20px 0;
+    border:none;
+    font-weight: 600;
+    -webkit-border-radius: 0 20px 20px 0;
+    -moz-border-radius: 0 20px 20px 0;
+    -ms-border-radius: 0 20px 20px 0;
+    -o-border-radius: 0 20px 20px 0;
+}
+
+.myUnordList{
+    display: flex;
+    justify-content: center;
+    text-align: start;
+    min-width: 500px;
+    min-height: 300px;
+    background-color: red;
+    padding: 30px 20px;
+    margin: 0 20px;
+    border-radius:10px;
+    -webkit-border-radius:10px;
+    -moz-border-radius:10px;
+    -ms-border-radius:10px;
+    -o-border-radius:10px;
+}
+
+.todo-item{
+    /* border: 2px solid gray; */
+    min-width: 250px;
+    list-style-type: none;
+    text-transform: capitalize;
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 10px;
+
+
+}
+
+span{
+    /*border: 2px solid white;
+    */background-color: aqua;
+    padding: 4px 40px;
+    border: none;
+    border-radius:20px;
+    -webkit-border-radius:20px;
+    -moz-border-radius:20px;
+    -ms-border-radius:20px;
+    -o-border-radius:20px;
+}
+
+.check-btn{
+    margin: 10px 0;
+    margin-left: 60px;
+    background-color: green;
+    border: none;
+    padding: 2px;
+    border-radius: 50%;
+    color: white;
+    font-size: 20px;
+    font-weight: 800;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+
+.delete-btn{
+    margin-left: 23px;
+    background-color:fuchsia;
+    border: none;
+    padding: 2px;
+    border-radius: 50%;
+    color: white;
+    font-weight: 800;
+    font-size: 20px;
+
+
+}
+
+.clear-btn {
+    padding: 15px;
+    margin: 10px auto;
+    font-size: large;
+    font-weight: 600;
+    background-color:deepskyblue ;
+    border: none;
+    cursor: pointer;
+    border-radius: 35px 0 35px 0;
+    -webkit-border-radius: 35px 0 35px 0;
+    -moz-border-radius: 35px 0 35px 0;
+    -ms-border-radius: 35px 0 35px 0;
+    -o-border-radius: 35px 0 35px 0;
+}
+.clear-btn:hover{
+    color: red;
+}
+
+.checkList {
+    text-decoration: line-through;
+}
+
+.notCheckList{
+    text-decoration: none;
+}
